@@ -204,6 +204,7 @@
             this.btnResta.TabIndex = 15;
             this.btnResta.Text = "-";
             this.btnResta.UseVisualStyleBackColor = true;
+            this.btnResta.Click += new System.EventHandler(this.btnOperacion_Click);
             // 
             // btnDividir
             // 
@@ -213,6 +214,7 @@
             this.btnDividir.TabIndex = 16;
             this.btnDividir.Text = "/";
             this.btnDividir.UseVisualStyleBackColor = true;
+            this.btnDividir.Click += new System.EventHandler(this.btnOperacion_Click);
             // 
             // btnMultiplicar
             // 
@@ -222,6 +224,7 @@
             this.btnMultiplicar.TabIndex = 17;
             this.btnMultiplicar.Text = "x";
             this.btnMultiplicar.UseVisualStyleBackColor = true;
+            this.btnMultiplicar.Click += new System.EventHandler(this.btnOperacion_Click);
             // 
             // btnPorcentaje
             // 
@@ -240,6 +243,7 @@
             this.btnPunto.TabIndex = 19;
             this.btnPunto.Text = ".";
             this.btnPunto.UseVisualStyleBackColor = true;
+            this.btnPunto.Click += new System.EventHandler(this.btnNumero_Click);
             // 
             // btnSuma
             // 
@@ -249,7 +253,7 @@
             this.btnSuma.TabIndex = 20;
             this.btnSuma.Text = "+";
             this.btnSuma.UseVisualStyleBackColor = true;
-            this.btnSuma.Click += new System.EventHandler(this.btnOperador_Click);
+            this.btnSuma.Click += new System.EventHandler(this.btnOperacion_Click);
             // 
             // btnIgual
             // 
@@ -290,7 +294,7 @@
             this.MaximizeBox = false;
             this.Name = "FormCalculadora";
             this.Text = "FormCalculadora";
-            this.Click += new System.EventHandler(this.btnNumero_Click);
+            this.Click += new System.EventHandler(this.btnOperacion_Click);
             this.ResumeLayout(false);
             this.PerformLayout();
 

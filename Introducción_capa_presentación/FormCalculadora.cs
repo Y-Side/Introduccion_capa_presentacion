@@ -28,12 +28,19 @@ namespace Introducción_capa_presentación
                 txtPantalla.Text = "";
                 esNuevoNumero = false;
             }
-                txtPantalla.Text += boton.Text;
+            if (txtPantalla.Text.Contains(".") && boton.Text == ".")
+            {
+                return;
+            }
+        txtPantalla.Text += boton.Text;
         }
 
-        private void btnOperador_Click(object sender, EventArgs e)
+        private void btnOperacion_Click(object sender, EventArgs e)
         {
-
+            Button boton = (Button)sender;
+            primerNumero = Convert.ToDouble(txtPantalla.Text);
+            operador = boton.Text;
+            esNuevoNumero = true;
         }
     }
 }
