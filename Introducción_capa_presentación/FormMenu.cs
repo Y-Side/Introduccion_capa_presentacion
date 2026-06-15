@@ -15,6 +15,25 @@ namespace Introducción_capa_presentación
         public FormMenu()
         {
             InitializeComponent();
+
+        }
+        private void btnEditor_Click(object sender, EventArgs e)
+        {
+            FormEditor formEditor = new FormEditor();
+            formEditor.ShowDialog();
+        }
+
+        private void btnPaint_Click(object sender, EventArgs e)
+        {
+            FormPaint formPaint = new FormPaint();
+            formPaint.ShowDialog();
+        }
+
+        private void btnCalculator_Click(object sender, EventArgs e)
+        {
+            FormCalculadora formCalculadora = new FormCalculadora();
+            formCalculadora.ShowDialog();
         }
     }
 }
+
