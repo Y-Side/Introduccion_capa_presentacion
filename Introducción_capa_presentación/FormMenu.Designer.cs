@@ -35,7 +35,7 @@
             // 
             // btnEditor
             // 
-            this.btnEditor.Location = new System.Drawing.Point(13, 13);
+            this.btnEditor.Location = new System.Drawing.Point(339, 121);
             this.btnEditor.Name = "btnEditor";
             this.btnEditor.Size = new System.Drawing.Size(148, 23);
             this.btnEditor.TabIndex = 0;
@@ -45,7 +45,7 @@
             // 
             // btnPaint
             // 
-            this.btnPaint.Location = new System.Drawing.Point(13, 42);
+            this.btnPaint.Location = new System.Drawing.Point(339, 67);
             this.btnPaint.Name = "btnPaint";
             this.btnPaint.Size = new System.Drawing.Size(148, 23);
             this.btnPaint.TabIndex = 1;
@@ -55,7 +55,7 @@
             // 
             // btnCalculator
             // 
-            this.btnCalculator.Location = new System.Drawing.Point(13, 71);
+            this.btnCalculator.Location = new System.Drawing.Point(339, 187);
             this.btnCalculator.Name = "btnCalculator";
             this.btnCalculator.Size = new System.Drawing.Size(148, 23);
             this.btnCalculator.TabIndex = 2;
