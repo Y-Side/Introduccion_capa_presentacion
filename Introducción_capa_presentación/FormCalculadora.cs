@@ -37,10 +37,10 @@ namespace Introducción_capa_presentación
 
         private void btnOperacion_Click(object sender, EventArgs e)
         {
-            Button boton = (Button)sender;
-            primerNumero = Convert.ToDouble(txtPantalla.Text);
-            operador = boton.Text;
-            esNuevoNumero = true;
+                Button boton = (Button)sender;
+                primerNumero = Convert.ToDouble(txtPantalla.Text);
+                operador = boton.Text;
+                esNuevoNumero = true;        
         }
 
         private void btnIgual_Click(object sender, EventArgs e)
@@ -56,11 +56,11 @@ namespace Introducción_capa_presentación
                 case "-":
                     resultado = primerNumero - segundoNumero;
                     break;
-                case "*":
+                case "x":
                     resultado = primerNumero * segundoNumero;
                     break;
                 case "/":
-                    if(segundoNumero == 0)
+                    if(segundoNumero == 0 || primerNumero == 0)
                     {
                         MessageBox.Show("No se puede dividir por cero");
                         btnAc.PerformClick();
