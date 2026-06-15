@@ -16,5 +16,10 @@ namespace Introducción_capa_presentación
         {
             InitializeComponent();
         }
+        private void cambiarColor_Click(object sender, EventArgs e)
+        {
+            Button botonPresionado = (Button)sender;
+            panelLienzo.BackColor = botonPresionado.BackColor;
+        }
     }
 }
