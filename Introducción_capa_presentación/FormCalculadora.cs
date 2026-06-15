@@ -42,5 +42,47 @@ namespace Introducción_capa_presentación
             operador = boton.Text;
             esNuevoNumero = true;
         }
+
+        private void btnIgual_Click(object sender, EventArgs e)
+        {
+            double segundoNumero = Convert.ToDouble(txtPantalla.Text);
+            double resultado = 0;
+
+            switch(operador)
+            {
+                case "+": 
+                    resultado = primerNumero + segundoNumero;
+                    break;
+                case "-":
+                    resultado = primerNumero - segundoNumero;
+                    break;
+                case "*":
+                    resultado = primerNumero * segundoNumero;
+                    break;
+                case "/":
+                    if(segundoNumero == 0)
+                    {
+                        MessageBox.Show("No se puede dividir por cero");
+                        btnAc.PerformClick();
+                        return;
+                    }
+                    resultado = primerNumero / segundoNumero;
+                    break;
+
+                default:
+                    return;
+            }
+            txtPantalla.Text = resultado.ToString();
+            primerNumero = resultado;
+            esNuevoNumero = true;
+        }
+
+        private void btnAc_Click(object sender, EventArgs e)
+        {
+            txtPantalla.Text = "0";
+            primerNumero = 0;
+            operador = "";
+            esNuevoNumero = true;
+        }
     }
 }

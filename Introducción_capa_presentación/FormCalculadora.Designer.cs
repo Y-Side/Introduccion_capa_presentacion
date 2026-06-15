@@ -61,7 +61,7 @@
             // txtPantalla
             // 
             this.txtPantalla.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPantalla.Location = new System.Drawing.Point(298, 65);
+            this.txtPantalla.Location = new System.Drawing.Point(194, 124);
             this.txtPantalla.Name = "txtPantalla";
             this.txtPantalla.ReadOnly = true;
             this.txtPantalla.Size = new System.Drawing.Size(116, 35);
@@ -71,16 +71,15 @@
             // 
             // btnCambioSigno
             // 
-            this.btnCambioSigno.Location = new System.Drawing.Point(201, 235);
+            this.btnCambioSigno.Location = new System.Drawing.Point(97, 294);
             this.btnCambioSigno.Name = "btnCambioSigno";
             this.btnCambioSigno.Size = new System.Drawing.Size(75, 23);
             this.btnCambioSigno.TabIndex = 2;
-            this.btnCambioSigno.Text = "+/-";
             this.btnCambioSigno.UseVisualStyleBackColor = true;
             // 
             // btnSeis
             // 
-            this.btnSeis.Location = new System.Drawing.Point(363, 177);
+            this.btnSeis.Location = new System.Drawing.Point(259, 236);
             this.btnSeis.Name = "btnSeis";
             this.btnSeis.Size = new System.Drawing.Size(75, 23);
             this.btnSeis.TabIndex = 3;
@@ -90,7 +89,7 @@
             // 
             // btnTres
             // 
-            this.btnTres.Location = new System.Drawing.Point(363, 206);
+            this.btnTres.Location = new System.Drawing.Point(259, 265);
             this.btnTres.Name = "btnTres";
             this.btnTres.Size = new System.Drawing.Size(75, 23);
             this.btnTres.TabIndex = 4;
@@ -100,7 +99,7 @@
             // 
             // btnCinco
             // 
-            this.btnCinco.Location = new System.Drawing.Point(282, 177);
+            this.btnCinco.Location = new System.Drawing.Point(178, 236);
             this.btnCinco.Name = "btnCinco";
             this.btnCinco.Size = new System.Drawing.Size(75, 23);
             this.btnCinco.TabIndex = 5;
@@ -110,7 +109,7 @@
             // 
             // btnOcho
             // 
-            this.btnOcho.Location = new System.Drawing.Point(282, 148);
+            this.btnOcho.Location = new System.Drawing.Point(178, 207);
             this.btnOcho.Name = "btnOcho";
             this.btnOcho.Size = new System.Drawing.Size(75, 23);
             this.btnOcho.TabIndex = 6;
@@ -120,7 +119,7 @@
             // 
             // btnDos
             // 
-            this.btnDos.Location = new System.Drawing.Point(282, 206);
+            this.btnDos.Location = new System.Drawing.Point(178, 265);
             this.btnDos.Name = "btnDos";
             this.btnDos.Size = new System.Drawing.Size(75, 23);
             this.btnDos.TabIndex = 7;
@@ -130,7 +129,7 @@
             // 
             // btnNueve
             // 
-            this.btnNueve.Location = new System.Drawing.Point(363, 148);
+            this.btnNueve.Location = new System.Drawing.Point(259, 207);
             this.btnNueve.Name = "btnNueve";
             this.btnNueve.Size = new System.Drawing.Size(75, 23);
             this.btnNueve.TabIndex = 8;
@@ -140,25 +139,25 @@
             // 
             // btnAc
             // 
-            this.btnAc.Location = new System.Drawing.Point(282, 119);
+            this.btnAc.Location = new System.Drawing.Point(97, 178);
             this.btnAc.Name = "btnAc";
             this.btnAc.Size = new System.Drawing.Size(75, 23);
             this.btnAc.TabIndex = 9;
             this.btnAc.Text = "AC";
             this.btnAc.UseVisualStyleBackColor = true;
+            this.btnAc.Click += new System.EventHandler(this.btnAc_Click);
             // 
             // btnBorrar
             // 
-            this.btnBorrar.Location = new System.Drawing.Point(201, 119);
+            this.btnBorrar.Location = new System.Drawing.Point(178, 178);
             this.btnBorrar.Name = "btnBorrar";
             this.btnBorrar.Size = new System.Drawing.Size(75, 23);
             this.btnBorrar.TabIndex = 10;
-            this.btnBorrar.Text = "<=";
             this.btnBorrar.UseVisualStyleBackColor = true;
             // 
             // btnSiete
             // 
-            this.btnSiete.Location = new System.Drawing.Point(201, 148);
+            this.btnSiete.Location = new System.Drawing.Point(97, 207);
             this.btnSiete.Name = "btnSiete";
             this.btnSiete.Size = new System.Drawing.Size(75, 23);
             this.btnSiete.TabIndex = 11;
@@ -168,7 +167,7 @@
             // 
             // btnCuatro
             // 
-            this.btnCuatro.Location = new System.Drawing.Point(201, 177);
+            this.btnCuatro.Location = new System.Drawing.Point(97, 236);
             this.btnCuatro.Name = "btnCuatro";
             this.btnCuatro.Size = new System.Drawing.Size(75, 23);
             this.btnCuatro.TabIndex = 12;
@@ -178,7 +177,7 @@
             // 
             // btnCero
             // 
-            this.btnCero.Location = new System.Drawing.Point(282, 235);
+            this.btnCero.Location = new System.Drawing.Point(178, 294);
             this.btnCero.Name = "btnCero";
             this.btnCero.Size = new System.Drawing.Size(75, 23);
             this.btnCero.TabIndex = 13;
@@ -188,7 +187,7 @@
             // 
             // btnUno
             // 
-            this.btnUno.Location = new System.Drawing.Point(201, 206);
+            this.btnUno.Location = new System.Drawing.Point(97, 265);
             this.btnUno.Name = "btnUno";
             this.btnUno.Size = new System.Drawing.Size(75, 23);
             this.btnUno.TabIndex = 14;
@@ -198,7 +197,7 @@
             // 
             // btnResta
             // 
-            this.btnResta.Location = new System.Drawing.Point(444, 177);
+            this.btnResta.Location = new System.Drawing.Point(340, 236);
             this.btnResta.Name = "btnResta";
             this.btnResta.Size = new System.Drawing.Size(75, 23);
             this.btnResta.TabIndex = 15;
@@ -208,7 +207,7 @@
             // 
             // btnDividir
             // 
-            this.btnDividir.Location = new System.Drawing.Point(444, 119);
+            this.btnDividir.Location = new System.Drawing.Point(340, 178);
             this.btnDividir.Name = "btnDividir";
             this.btnDividir.Size = new System.Drawing.Size(75, 23);
             this.btnDividir.TabIndex = 16;
@@ -218,7 +217,7 @@
             // 
             // btnMultiplicar
             // 
-            this.btnMultiplicar.Location = new System.Drawing.Point(444, 148);
+            this.btnMultiplicar.Location = new System.Drawing.Point(340, 207);
             this.btnMultiplicar.Name = "btnMultiplicar";
             this.btnMultiplicar.Size = new System.Drawing.Size(75, 23);
             this.btnMultiplicar.TabIndex = 17;
@@ -228,16 +227,15 @@
             // 
             // btnPorcentaje
             // 
-            this.btnPorcentaje.Location = new System.Drawing.Point(363, 119);
+            this.btnPorcentaje.Location = new System.Drawing.Point(259, 178);
             this.btnPorcentaje.Name = "btnPorcentaje";
             this.btnPorcentaje.Size = new System.Drawing.Size(75, 23);
             this.btnPorcentaje.TabIndex = 18;
-            this.btnPorcentaje.Text = "%";
             this.btnPorcentaje.UseVisualStyleBackColor = true;
             // 
             // btnPunto
             // 
-            this.btnPunto.Location = new System.Drawing.Point(363, 235);
+            this.btnPunto.Location = new System.Drawing.Point(259, 294);
             this.btnPunto.Name = "btnPunto";
             this.btnPunto.Size = new System.Drawing.Size(75, 23);
             this.btnPunto.TabIndex = 19;
@@ -247,7 +245,7 @@
             // 
             // btnSuma
             // 
-            this.btnSuma.Location = new System.Drawing.Point(444, 206);
+            this.btnSuma.Location = new System.Drawing.Point(340, 265);
             this.btnSuma.Name = "btnSuma";
             this.btnSuma.Size = new System.Drawing.Size(75, 23);
             this.btnSuma.TabIndex = 20;
@@ -257,18 +255,19 @@
             // 
             // btnIgual
             // 
-            this.btnIgual.Location = new System.Drawing.Point(444, 235);
+            this.btnIgual.Location = new System.Drawing.Point(340, 294);
             this.btnIgual.Name = "btnIgual";
             this.btnIgual.Size = new System.Drawing.Size(75, 23);
             this.btnIgual.TabIndex = 21;
             this.btnIgual.Text = "=";
             this.btnIgual.UseVisualStyleBackColor = true;
+            this.btnIgual.Click += new System.EventHandler(this.btnIgual_Click);
             // 
             // FormCalculadora
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(561, 450);
             this.Controls.Add(this.btnIgual);
             this.Controls.Add(this.btnSuma);
             this.Controls.Add(this.btnPunto);
