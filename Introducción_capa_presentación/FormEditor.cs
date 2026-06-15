@@ -16,5 +16,39 @@ namespace Introducción_capa_presentación
         {
             InitializeComponent();
         }
+
+        private void guardarToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            sfdGuardar.Title = "Guardar archivo de texto";
+            sfdGuardar.Filter = "Archivos de texto (*.txt)|*.txt|Todos los archivos (*.*)|*.*";
+            sfdGuardar.DefaultExt = ".txt";
+            
+            if (sfdGuardar.ShowDialog() == DialogResult.OK)
+            {
+                try
+                {
+                    String rutaArchivo = sfdGuardar.FileName;
+
+                    System.IO.File.WriteAllText(rutaArchivo, txtContent.Text);
+                    MessageBox.Show
+                        (
+                        "Archivo guardado exitosamente.",
+                        "Éxito",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information
+                    );
+                }
+                catch(Exception ex)
+                {
+                    MessageBox.Show
+                        (
+                        "Error al guardar el archivo: " + ex.Message,
+                        "Error",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error
+                    );
+                }
+            }
+        }
     }
 }
